@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Umesh Prajapati. I ship products, and the systems under them.">
+<style>
+.s{font-family:"General Sans","Helvetica Neue",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,"DejaVu Sans Mono",monospace;font-size:15px}
+.w{stroke:#be5129;stroke-width:2.5;fill:none;stroke-dasharray:7 9;animation:f 1.4s linear infinite}
+.n{fill:#efe9d2;stroke:#16140e;stroke-opacity:.28}
+@keyframes f{to{stroke-dashoffset:-32}}
+@media(prefers-reduced-motion:reduce){.w{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="378" rx="18" fill="#fffcf0" stroke="#16140e" stroke-opacity=".16"/>
+<g fill="#16140e">
+<text class="s" x="56" y="78" font-size="20" fill="#be5129" font-weight="600">Full-stack engineer, Ahmedabad</text>
+<text class="s" x="52" y="166" font-size="72" font-weight="700" letter-spacing="-2.4">Umesh Prajapati</text>
+<text class="s" x="56" y="222" font-size="27" opacity=".86">I ship products, and the systems</text>
+<text class="s" x="56" y="257" font-size="27" opacity=".86">under them.</text>
+<text class="m" x="56" y="326" opacity=".72">Laravel / React / Next.js / Go / AWS</text>
+</g>
+<path class="w" d="M770 190H826M926 190C955 190 945 94 984 94M926 190H984M926 190C955 190 945 286 984 286"/>
+<g class="n"><rect x="670" y="164" width="100" height="52" rx="9"/><rect x="984" y="68" width="156" height="52" rx="9"/><rect x="984" y="164" width="156" height="52" rx="9"/><rect x="984" y="260" width="156" height="52" rx="9"/></g>
+<rect x="826" y="160" width="100" height="60" rx="9" fill="#be5129"/>
+<g class="m" fill="#16140e" text-anchor="middle"><text x="720" y="195">request</text><text x="876" y="195" fill="#fffcf0" font-weight="700">api</text><text x="1062" y="99">queue</text><text x="1062" y="195">database</text><text x="1062" y="291">cache</text></g>
+</svg>
