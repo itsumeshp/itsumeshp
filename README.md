@@ -30,19 +30,6 @@ It walks foreign-key graphs and Laravel polymorphic relations in a read-only tra
 
 ---
 
-## Public Repositories
-
-| Repository | Focus | Stack |
-|---|---|---|
-| **[rowpull](https://github.com/itsumeshp/rowpull)** | MySQL row subsetting, schema/relation discovery, PII masking, and leak checks | `Go` `MySQL` `CLI` |
-| **[apna-mandi](https://github.com/itsumeshp/apna-mandi)** | Multi-category grocery storefront with SSR, search, wishlist, and checkout flows | `TypeScript` `TanStack Start` `React 19` `Tailwind v4` |
-| **[dbadmin](https://github.com/itsumeshp/dbadmin)** | Data-dense admin workspace using typed routing, server state, and table grids | `TypeScript` `React 19` `TanStack` `Redux Toolkit` |
-| **[laravel-websockets](https://github.com/itsumeshp/laravel-websockets)** | Real-time one-to-one messaging with private channels and Sanctum auth | `Laravel` `Vue` `WebSockets` |
-| **[laravel-11-starter](https://github.com/itsumeshp/laravel-11-starter)** | Application starter with RBAC, DataTables, activity logging, and exports | `PHP` `Laravel` `Blade` |
-| **[laravel-tips](https://github.com/itsumeshp/laravel-tips)** | Concise Eloquent and query notes distilled from production work | `Laravel` `Eloquent` |
-
----
-
 ## Open Source Contributions
 
 Active pull requests and fixes across ecosystem tools:
@@ -55,6 +42,19 @@ Active pull requests and fixes across ecosystem tools:
 
 ---
 
+## Public Repositories
+
+| Repository | Focus | Stack |
+|---|---|---|
+| **[rowpull](https://github.com/itsumeshp/rowpull)** | MySQL row subsetting, schema/relation discovery, PII masking, and leak checks | `Go` `MySQL` `CLI` |
+| **[apna-mandi](https://github.com/itsumeshp/apna-mandi)** | Multi-category grocery storefront with SSR, search, wishlist, and checkout flows | `TypeScript` `TanStack Start` `React 19` `Tailwind v4` |
+| **[dbadmin](https://github.com/itsumeshp/dbadmin)** | Admin panel UI starter with typed routing, sidebar layout, auth screens, and shared API error handling | `TypeScript` `React 19` `TanStack` `Redux Toolkit` |
+| **[laravel-websockets](https://github.com/itsumeshp/laravel-websockets)** | Real-time one-to-one messaging with private channels and Sanctum auth | `Laravel` `Vue` `WebSockets` |
+| **[laravel-11-starter](https://github.com/itsumeshp/laravel-11-starter)** | Application starter with RBAC, DataTables, activity logging, and exports | `PHP` `Laravel` `Blade` |
+| **[laravel-tips](https://github.com/itsumeshp/laravel-tips)** | Concise Eloquent and query notes distilled from production work | `Laravel` `Eloquent` |
+
+---
+
 ## Production Systems & Experience
 
 Over 5 years across **Bytes Technolab** (2024–Present, onsite at DB Corp / Divya Bhaskar), **WebMob Technologies** (2023–2024), and **RainStream Technologies** (2021–2023):
@@ -64,36 +64,30 @@ Over 5 years across **Bytes Technolab** (2024–Present, onsite at DB Corp / Div
 | **OMS & MDM Platforms, DB Corp** | Enterprise order management, logistics, and master-data interfaces with React Router 7, TanStack Query, Sentry, Redis caching, and GCP deployments | `React 19` `React Router` `Python` `PostgreSQL` `Redis` `GCP` |
 | **Publishing & Contest Systems** | Queue-backed contest engine (100K+ entries/event, automated draws, AI-assisted coupon checks), multilingual editorial CMS, and financial reporting | `Laravel` `CodeIgniter` `MySQL` `Redis` |
 | **Typed SaaS & Accounting PWAs** | OpenAPI-typed FastAPI + SQLAlchemy backends paired with React/TanStack frontends, PDF/Excel reporting, and Vitest/Playwright/pytest coverage | `FastAPI` `SQLAlchemy` `PostgreSQL` `React` `Playwright` |
-| **Lead Management & Wellness SaaS** | Multi-tenant RBAC CRM pipelines, typed GraphQL APIs, in-app purchase verification, and real-time FCM notifications | `Laravel` `GraphQL` `Vue` `AWS` |
-| **Developer CLIs & Billing** | Local CLI tools in Go and Laravel Zero for safe DB subsetting and git-to-timesheet automation, plus Stripe and Tap webhook billing | `Go` `Laravel Zero` `Stripe` `Tap Payments` |
 
 ---
 
 ## Tech Stack
 
-| Area | Technologies |
-|---|---|
-| **Backend & APIs** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) |
-| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=tanstack&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Data, Infra & QA** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
+**Core:** PHP, Laravel, TypeScript, React, Next.js, Vue, Python, FastAPI, Go, GraphQL
+
+**Data and infrastructure:** MySQL, PostgreSQL, Redis, Docker, AWS, Google Cloud, Sentry, Playwright
 
 ---
 
 ## GitHub Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsumeshp&theme=github_dark">
-    <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsumeshp&theme=github" alt="GitHub profile summary and 12-month contribution graph for itsumeshp">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsumeshp&theme=github_dark">
-    <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsumeshp&theme=github" alt="Top programming languages across public repositories for itsumeshp">
-  </picture>
+  <a href="https://commit-history.com/itsumeshp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/itsumeshp?theme=dark">
+      <img src="https://commit-history.com/embed/itsumeshp" alt="Commit history chart for itsumeshp">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <sub>Cards reflect activity on this public GitHub account; enterprise, client, and agency builds also run across private and local repositories.</sub>
+  <sub>Most of my client and company work is in private repositories.</sub>
 </p>
 
 ---
