@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://imumesh.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/umeshp1103"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/itsumeshp/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://imumesh.com/contact"><b>Contact</b></a> &nbsp;·&nbsp;
   <a href="mailto:itsumeshp@gmail.com"><b>Email</b></a>
 </p>
@@ -47,6 +47,7 @@ It walks foreign-key graphs and Laravel polymorphic relations in a read-only tra
 
 Active pull requests and fixes across ecosystem tools:
 
+- **[laravel/ai #1327](https://github.com/laravel/ai/pull/1327)**: preserve input order for batch embeddings on the remaining providers
 - **[dedoc/scramble #1401](https://github.com/dedoc/scramble/pull/1401)**: add PHPDoc `object{...}` shape parsing and class resolution for OpenAPI schema generation
 - **[dedoc/scramble #1402](https://github.com/dedoc/scramble/pull/1402)**: encode numeric validation property names (`0`, `1`, ...) as a JSON object instead of an array
 - **[modelcontextprotocol/php-sdk #834](https://github.com/modelcontextprotocol/php-sdk/pull/834)**: prevent OAuth discovery from logging the initial authorization server as a server change
