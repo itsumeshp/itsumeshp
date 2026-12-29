@@ -36,7 +36,7 @@ It walks foreign-key graphs and Laravel polymorphic relations in a read-only tra
 |---|---|---|
 | **[rowpull](https://github.com/itsumeshp/rowpull)** | MySQL row subsetting, schema/relation discovery, PII masking, and leak checks | `Go` `MySQL` `CLI` |
 | **[apna-mandi](https://github.com/itsumeshp/apna-mandi)** | Multi-category grocery storefront with SSR, search, wishlist, and checkout flows | `TypeScript` `TanStack Start` `React 19` `Tailwind v4` |
-| **[dbadmin](https://github.com/itsumeshp/dbadmin)** | Data-dense admin workspace using typed routing, server state, and table grids | `TypeScript` `React 19` `TanStack` `Redux Toolkit` |
+| **[dbadmin](https://github.com/itsumeshp/dbadmin)** | Admin panel UI starter with typed routing, sidebar layout, auth screens, and shared API error handling | `TypeScript` `React 19` `TanStack` `Redux Toolkit` |
 | **[laravel-websockets](https://github.com/itsumeshp/laravel-websockets)** | Real-time one-to-one messaging with private channels and Sanctum auth | `Laravel` `Vue` `WebSockets` |
 | **[laravel-11-starter](https://github.com/itsumeshp/laravel-11-starter)** | Application starter with RBAC, DataTables, activity logging, and exports | `PHP` `Laravel` `Blade` |
 | **[laravel-tips](https://github.com/itsumeshp/laravel-tips)** | Concise Eloquent and query notes distilled from production work | `Laravel` `Eloquent` |
